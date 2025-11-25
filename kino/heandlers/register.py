@@ -6,10 +6,10 @@ from aiogram.exceptions import TelegramBadRequest
 from aiogram.types import ChatMemberUpdated
 import re # URL tekshirish uchun
 
-from kino.config import admin_id as ADMINS
+from config import admin_id as ADMINS
 from base import add_user, get_channels, block_user, unblock_user, get_social_channels 
 # Eslatma: utils.py da check_subscription funksiyasi mavjud bo'lishi kerak.
-from kino.utils import check_subscription 
+from utils import check_subscription 
 
 register = Router()
 

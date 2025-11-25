@@ -5,7 +5,7 @@ from heandlers.register import register
 from heandlers.movie import movie_router
 from heandlers.admin import admin_router
 from heandlers.block import router as block
-from kino.config import BOT_TOKEN, admin_id 
+from config import BOT_TOKEN, admin_id 
 from aiogram.enums import ParseMode
 from aiogram.client.default import DefaultBotProperties
 from base import init_db

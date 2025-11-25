@@ -5,7 +5,7 @@ from aiogram.fsm.state import State, StatesGroup
 from aiogram.fsm.context import FSMContext
 from aiogram.utils.keyboard import InlineKeyboardBuilder
 
-from kino.config import admin_id as ADMINS
+from config import admin_id as ADMINS
 from base import (
     add_movie, get_channels, add_channel, remove_channel, get_stats,
     update_movie, remove_movie, get_movie, get_all_movies,

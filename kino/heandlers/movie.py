@@ -1,7 +1,7 @@
 from aiogram import Router, Bot
 from aiogram.types import Message, CallbackQuery
 from aiogram.utils.keyboard import InlineKeyboardBuilder
-from kino.config import admin_id as ADMINS
+from config import admin_id as ADMINS
 from base import get_movie, get_channels
 
 
